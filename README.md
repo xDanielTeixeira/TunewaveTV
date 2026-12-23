@@ -23,6 +23,58 @@ Clica no link acima e o download começa logo.
 
 Para atualizar, apaga a pasta antiga e extrai a nova versão. Os teus dados (login, favoritos, posições) ficam guardados.
 
+## Atalhos de teclado
+
+| Onde | Tecla | O que faz |
+|---|---|---|
+| Em qualquer ecrã | `Ctrl+1` / `Ctrl+2` / `Ctrl+3` / `Ctrl+4` | TV em direto · Filmes · Séries · Guia |
+| | `Ctrl+K` | Pesquisa global (canais, filmes e séries) |
+| TV em direto | `F` ou `F11` | Ecrã inteiro |
+| | `G` | Guia do canal |
+| | `Ctrl+D` | Adicionar/remover dos favoritos |
+| | `Page Up` / `Page Down` | Canal anterior / seguinte |
+| Ecrã inteiro (TV) | `↑` / `↓` | Canal anterior / seguinte |
+| | Números | Ir para o canal com esse número |
+| Filmes e séries | `Espaço` | Pausa / continuar |
+| | `←` / `→` | Recuar / avançar 10 segundos |
+| | `↑` / `↓` | Avançar / recuar 1 minuto |
+| | `Page Up` / `Page Down` | Episódio anterior / seguinte |
+| Vídeo | `M` | Sem som |
+| | `+` / `−` | Volume |
+| | `Esc` | Sair do ecrã inteiro |
+
+## Problemas comuns
+
+**O antivírus bloqueou ou apagou um ficheiro.**
+Acontece porque a app ainda não está assinada digitalmente. Restaura o ficheiro na quarentena do antivírus
+e adiciona a pasta do TunewaveTV às exceções.
+
+**Aparece um erro a dizer que falta uma DLL.**
+A app foi aberta de dentro do `.zip`. Extrai a pasta toda (botão direito → *Extrair tudo*) e abre o
+`tunewave_tv.exe` dessa pasta.
+
+**Um canal não abre ou a imagem para.**
+Na TV em direto, usa o botão **Testar sinal** (por cima da lista de canais) para ver a qualidade dos canais,
+e o botão do velocímetro (**Testar a internet**) para medir a tua ligação. Assim percebes se o problema é da tua
+rede ou do servidor IPTV.
+
+## Desinstalar e onde ficam os dados
+
+A app não tem instalador: para a desinstalar, basta apagar a pasta onde a extraíste.
+
+Os teus dados (login, favoritos, posições dos filmes e o catálogo) ficam em:
+
+```
+%APPDATA%\com.tunewavetv\TunewaveTV
+```
+
+Cola este caminho na barra do Explorador de Ficheiros para abrir a pasta. Apaga-a se quiseres remover tudo ou
+começar do zero.
+
+## Histórico de versões
+
+- **0.1.0** (23/12/2026): primeira versão de testes para Windows.
+
 ## Requisitos
 
 - Windows 10 ou 11, 64 bits
