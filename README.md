@@ -6,7 +6,7 @@ Leitor IPTV (Xtream Codes) para Windows: TV em direto, filmes, séries e guia de
 
 ## Download
 
-### 👉 [Descarregar TunewaveTV para Windows (.zip, 35 MB)](https://github.com/danielmteixeirawork-prog/TunewaveTV/releases/latest/download/TunewaveTV-windows-x64.zip)
+### 👉 [Descarregar TunewaveTV para Windows (.zip, 35 MB)](https://github.com/xDanielTeixeira/TunewaveTV/releases/latest/download/TunewaveTV-windows-x64.zip)
 
 Clica no link acima e o download começa logo.
 **Não uses** o botão verde «Code → Download ZIP» nem o «Source code»: esses só trazem este texto, não a app.
