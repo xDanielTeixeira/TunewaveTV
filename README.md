@@ -73,6 +73,7 @@ começar do zero.
 
 ## Histórico de versões
 
+- **0.1.1** (23/12/2026): filmes e séries muito mais rápidos em catálogos grandes, atualização das listas mais leve, aviso quando a lista não atualiza, capas visíveis primeiro.
 - **0.1.0** (23/12/2026): primeira versão de testes para Windows.
 
 ## Requisitos
