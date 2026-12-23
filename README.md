@@ -6,7 +6,7 @@ Leitor IPTV (Xtream Codes) para Windows: TV em direto, filmes, séries e guia de
 
 ## Download
 
-👉 **[Descarregar a versão mais recente](../../releases/latest)**: ficheiro `TunewaveTV-…-windows-x64.zip`
+👉 **[Descarregar (página das versões)](../../releases)**: ficheiro `TunewaveTV-…-windows-x64.zip`
 
 ## Instalar
 
